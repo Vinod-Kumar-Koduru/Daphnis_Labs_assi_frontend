@@ -1,0 +1,33 @@
+body {
+  background: #0a0f24;
+  color: white;
+  font-family: Arial;
+  margin: 0;
+}
+
+.app {
+  padding: 20px;
+}
+.drop-buttons{
+  display:flex;
+  flex-direction:row;
+  gap:2rem;
+}
+
+.controls {
+  background: #1a2338;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.controls button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+}
+
+.board {
+  border: 1px solid #333;
+  margin-top: 20px;
+}

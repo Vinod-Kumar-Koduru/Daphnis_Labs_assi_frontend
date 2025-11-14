@@ -1,0 +1,42 @@
+:root{
+  --background-color:#000000;
+  --text-color: #000000;
+  --font-family: Arial;
+  --controls-background: #000000;
+  --card-color:linear-gradient( #005aa7 0%, #fffde4 100%);
+}
+
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.main-heading{
+  color:#ffffff;
+}
+.app {
+  padding: 20px;
+}
+
+.controls {
+  background: var(--card-color);
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.controls button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+}
+
+.board {
+  border: 1px solid #333;
+  margin-top: 20px;
+}
